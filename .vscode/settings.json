@@ -1,0 +1,19 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPath": "/Volumes/Data02/programmes/HSP_zigbee_smarthome/esp-idf",
+    "idf.pythonInstallPath": "/usr/local/Caskroom/miniconda/base/bin/python",
+    "idf.openOcdConfigs": [
+        "board/esp32h2-bridge.cfg"
+    ],
+    "idf.port": "/dev/tty.usbmodemFD3201",
+    "idf.toolsPath": "/Users/wonters/.espressif",
+    "idf.customExtraVars": {
+        "OPENOCD_SCRIPTS": "/Users/wonters/.espressif/tools/openocd-esp32/v0.12.0-esp32-20230921/openocd-esp32/share/openocd/scripts",
+        "ESP_ROM_ELF_DIR": "/Users/wonters/.espressif/tools/esp-rom-elfs/20230320/",
+        "IDF_TARGET": "esp32h2"
+    },
+    "idf.flashType": "UART",
+    "files.associations": {
+        "esp_zigbee_ha_standard.h": "c"
+    }
+}
