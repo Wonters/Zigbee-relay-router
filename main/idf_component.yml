@@ -3,6 +3,9 @@ dependencies:
   espressif/esp-zboss-lib: "1.0.9"
   espressif/esp-zigbee-lib: "1.0.9"
   espressif/led_strip: "~2.0.0"
+  light-blicker:
+    git: git@gitlab.com:shift204308/esp32h2-components/light-blinker.git
+    version: "main"
   ## Required IDF version
   idf:
     version: ">=5.0.0"

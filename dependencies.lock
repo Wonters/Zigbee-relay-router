@@ -33,11 +33,20 @@ dependencies:
     source:
       type: idf
     version: 5.2.1
+  light-blicker:
+    component_hash: 07a84bda246cd75099d2f1d20d660e2cbd5b07dbb141d839f092986aa345646d
+    dependencies: []
+    source:
+      git: git@gitlab.com:shift204308/esp32h2-components/light-blinker.git
+      path: .
+      type: git
+    version: f1ea8343160811953eed3977c58df71690fd7d29
 direct_dependencies:
 - espressif/esp-zboss-lib
 - espressif/esp-zigbee-lib
 - espressif/led_strip
 - idf
-manifest_hash: b1a9cf663fc581b3e7233e85b3b4d214b9cb14a8e0fb9838ccf30a8f23ec572a
+- light-blicker
+manifest_hash: 028f26b9d0437d2fb8ba774b155efa3c9806c22a6abd1d84c8db6e3df99c5df6
 target: esp32h2
 version: 2.0.0
