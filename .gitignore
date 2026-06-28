@@ -1,0 +1,41 @@
+# ESP-IDF build
+build/
+build_*/
+
+# Component Manager (téléchargé automatiquement au build)
+managed_components/
+
+# Sauvegardes Kconfig
+sdkconfig.old
+sdkconfig.old.*
+
+# macOS
+.DS_Store
+
+# Éditeurs
+*.swp
+*.swo
+*~
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# VS Code / Cursor — chemins machine-spécifiques (port série, IDF path…)
+.vscode/settings.json
+
+# Python
+__pycache__/
+*.pyc
+.mypy_cache/
+
+# LSP / analyse statique
+.clangd
+.cache/
+
+# Debug ESP-IDF
+debug.log
+esp-idf-vscode-generated.gdb
+gdbinit
+
+# Tests (si ajoutés plus tard)
+pytest_embedded_log/

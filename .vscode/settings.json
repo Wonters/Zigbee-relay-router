@@ -1,11 +1,12 @@
 {
     "C_Cpp.intelliSenseEngine": "default",
     "idf.espIdfPath": "/Volumes/Data02/programmes/HSP_zigbee_smarthome/esp-idf",
+    "idf.buildPath": "${workspaceFolder}/relay-zigbee/build",
     "idf.pythonInstallPath": "/usr/local/Caskroom/miniconda/base/bin/python",
     "idf.openOcdConfigs": [
         "board/esp32h2-bridge.cfg"
     ],
-    "idf.port": "/dev/tty.usbmodemFD3201",
+    "idf.port": "/dev/tty.usbmodemFD3401",
     "idf.toolsPath": "/Users/wonters/.espressif",
     "idf.customExtraVars": {
         "OPENOCD_SCRIPTS": "/Users/wonters/.espressif/tools/openocd-esp32/v0.12.0-esp32-20230921/openocd-esp32/share/openocd/scripts",
@@ -18,6 +19,8 @@
         "blinker.h": "c",
         "esp_timer.h": "c",
         "light_driver.h": "c",
+        "relay_driver.h": "c",
         "esp_zigbee_core.h": "c"
-    }
+    },
+    "idf.currentSetup": "/Volumes/Data02/programmes/HSP_zigbee_smarthome/esp-idf"
 }
